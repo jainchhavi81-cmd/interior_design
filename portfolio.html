@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bespoke Portfolio | Bhumi Designs - Project Gallery</title>
+  
+  <meta name="description" content="View our portfolio of luxury minimalist interior designs. Explore residential loft renovations, modular kitchens, and modern creative workspaces.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        BHUMI DESIGNS<span class="logo-dot"></span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+          <li><a href="interactive.html">Design Tools</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="sun-icon" viewBox="0 0 24 24"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.01c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24"><path d="M12.3 22h-.1c-5.5 0-10-4.5-10-10 0-4.7 3.3-8.8 8-9.7.5-.1 1 .3 1 .8s-.3.9-.8.9c-3.6.7-6.2 3.9-6.2 7.7 0 4.4 3.6 8 8 8 3.8 0 7-2.6 7.7-6.2.1-.5.6-.8 1.1-.8.5 0 .9.4.8.9-.9 4.7-5 8-9.7 8z"/></svg>
+        </button>
+        <button class="btn btn-primary btn-sm btn-pill" onclick="document.getElementById('consultation-modal').classList.add('open')">
+          Book Consultation
+        </button>
+        <button class="menu-btn" aria-label="Toggle menu">
+          <span class="menu-btn-burger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Title Banner -->
+  <section style="padding: 10rem 0 5rem 0; background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);">
+    <div class="container" style="text-align: center;">
+      <span style="font-family: var(--font-subheading); color: var(--accent-sage); font-weight: 600; text-transform: uppercase; letter-spacing: 0.15em;">Showcase</span>
+      <h1 style="margin-top: 0.5rem;">Bespoke Design Portfolio</h1>
+    </div>
+  </section>
+
+  <!-- Interactive Before & After Slider Section -->
+  <section style="padding: 6rem 0; background-color: var(--bg-primary);">
+    <div class="container" style="max-width: 900px;">
+      <div style="text-align: center; margin-bottom: 3.5rem;">
+        <span style="font-family: var(--font-subheading); color: var(--accent-clay); font-weight: 700; text-transform: uppercase; font-size: 0.85rem;">Interactive Renovation</span>
+        <h2 style="margin-top: 0.5rem; margin-bottom: 1rem;">Before & After Transformations</h2>
+        <p style="color: var(--text-secondary); font-size: 0.95rem;">Drag the center slider handles to watch our SoHo Alabaster Loft transform from a raw concrete shell to a curated luxury sanctuary.</p>
+      </div>
+
+      <!-- Slider Component -->
+      <div class="before-after-container">
+        <!-- Before (Left slide) - simulated with CSS filters -->
+        <div class="before-img">
+          <img src="assets/hero_bg.png" alt="Before Loft Renovation" style="filter: grayscale(1) brightness(0.5) blur(1px); transform: scale(1.01);">
+          <span class="slider-label before">Before Shell</span>
+        </div>
+        <!-- After (Right slide overlay) -->
+        <div class="after-img">
+          <img src="assets/hero_bg.png" alt="After Loft Renovation">
+          <span class="slider-label after">After Bhumi Styling</span>
+        </div>
+        <!-- Drag indicators -->
+        <div class="slider-handle-bar">
+          <div class="slider-handle-circle">↔</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Masonry Gallery with Categories -->
+  <section style="padding: 6rem 0; background-color: var(--bg-secondary);">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h2>Completed Work</h2>
+      </div>
+
+      <!-- Filters -->
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="kitchen">Kitchens</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="portfolio-grid">
+        <!-- Item 1 -->
+        <div class="portfolio-item" data-category="residential">
+          <img src="assets/hero_bg.png" alt="The Alabaster Sanctuary SoHo">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Residential</span>
+            <h3 class="portfolio-title">The Alabaster Sanctuary</h3>
+            <span class="portfolio-view-project">View Loft Study →</span>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="portfolio-item" data-category="kitchen">
+          <img src="assets/kitchen_project.png" alt="Sleek Slate Kitchen Tribeca">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Kitchen</span>
+            <h3 class="portfolio-title">Sleek Slate Kitchen</h3>
+            <span class="portfolio-view-project">View Kitchen Study →</span>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="portfolio-item" data-category="commercial">
+          <img src="assets/office_project.png" alt="Urban Forest Office Brooklyn">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Commercial</span>
+            <h3 class="portfolio-title">Urban Forest Workspace</h3>
+            <span class="portfolio-view-project">View Office Study →</span>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="portfolio-item" data-category="residential">
+          <img src="assets/visualizer_room.png" alt="Linen Serenity Bedroom">
+          <div class="portfolio-overlay">
+            <span class="portfolio-category">Residential</span>
+            <h3 class="portfolio-title">Linen Serenity Bedroom</h3>
+            <span class="portfolio-view-project">View Bedroom Study →</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Project Case Study -->
+  <section style="padding: 6rem 0; background-color: var(--bg-primary);">
+    <div class="container">
+      <div style="max-width: 800px; margin: 0 auto;">
+        <span style="font-family: var(--font-subheading); color: var(--accent-sage); font-weight: 600; text-transform: uppercase;">Featured Case Study</span>
+        <h2 style="margin-top: 0.5rem; margin-bottom: 3rem;">Project: The Alabaster SoHo Sanctuary</h2>
+        
+        <div style="display: flex; flex-direction: column; gap: 2.5rem;">
+          <div style="border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+            <h4 style="font-family: var(--font-heading); font-weight: 700; color: var(--accent-clay); margin-bottom: 0.5rem;">01 / The Challenge</h4>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">
+              A creative couple purchased a 1,800 sq ft industrial SoHo loft with soaring 14-foot ceilings but minimal natural layout zoning and cold brick columns. They desired a space that felt warm, quiet, and grounded, while retaining the open spatial volume.
+            </p>
+          </div>
+          <div style="border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+            <h4 style="font-family: var(--font-heading); font-weight: 700; color: var(--accent-clay); margin-bottom: 0.5rem;">02 / Our Approach</h4>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">
+              We utilized warm alabaster white micro-cement coatings for the walls to reflect afternoon light. Curving timber partitions were erected to zone the home office without doors. Custom organic linen sofas and low platforms were sourced to establish grounding lines.
+            </p>
+          </div>
+          <div>
+            <h4 style="font-family: var(--font-heading); font-weight: 700; color: var(--accent-clay); margin-bottom: 0.5rem;">03 / The Outcome</h4>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;">
+              A tranquil sanctuary that feels cohesive and expansive. The natural wood slats and textures absorb echoes, establishing a hushed quietness. The clients approved all 3D mockups via our dashboard, delivering the project 2 weeks ahead of scheduled timeline.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-logo-desc">
+        <a href="index.html" class="logo">
+          BHUMI DESIGNS<span class="logo-dot"></span>
+        </a>
+        <p class="footer-desc">
+          Fusing luxury minimalism with warm, organic earthy styles to design bespoke homes and workspaces. Pinterest-inspired.
+        </p>
+      </div>
+      <div class="footer-links-col">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services Overview</a></li>
+          <li><a href="portfolio.html">Bespoke Portfolio</a></li>
+          <li><a href="packages.html">Design Packages</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="interactive.html">Cost Calculator</a></li>
+          <li><a href="interactive.html#visualizer">Color Visualizer</a></li>
+          <li><a href="blog.html">Design Blog</a></li>
+          <li><a href="support.html">FAQ Support</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay Inspired</h4>
+        <p>Subscribe to receive aesthetic design guides, space saving tips, and luxury color palettes directly.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Bhumi Designs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Consultation Modal -->
+  <div class="modal" id="consultation-modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h3 style="margin-bottom: 0.5rem;">Book Your Free Consultation</h3>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 2rem;">Claim your 30-minute virtual session with a lead interior designer.</p>
+      <form class="validated-form">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Request Schedule</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>

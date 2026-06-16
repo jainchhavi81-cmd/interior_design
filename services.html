@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Bhumi Designs - 14 Bespoke Design Verticals</title>
+  
+  <meta name="description" content="Explore the 14 detailed interior design services offered by Bhumi Designs. From modular kitchens and living rooms to full turnkey workspace solutions.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <style>
+    .search-filter-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      margin-bottom: 4rem;
+      flex-wrap: wrap;
+    }
+    .search-wrapper {
+      position: relative;
+      flex: 1;
+      min-width: 280px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 1rem 1rem 1rem 3rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-xl);
+      background-color: var(--bg-secondary);
+      outline: none;
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      transition: all var(--transition-fast);
+    }
+    .search-input:focus {
+      background-color: var(--bg-primary);
+      border-color: var(--accent-sage);
+      box-shadow: 0 0 0 3px rgba(95, 112, 101, 0.1);
+    }
+    .search-icon {
+      position: absolute;
+      left: 1.25rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-tertiary);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        BHUMI DESIGNS<span class="logo-dot"></span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="interactive.html">Design Tools</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="sun-icon" viewBox="0 0 24 24"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.01c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24"><path d="M12.3 22h-.1c-5.5 0-10-4.5-10-10 0-4.7 3.3-8.8 8-9.7.5-.1 1 .3 1 .8s-.3.9-.8.9c-3.6.7-6.2 3.9-6.2 7.7 0 4.4 3.6 8 8 8 3.8 0 7-2.6 7.7-6.2.1-.5.6-.8 1.1-.8.5 0 .9.4.8.9-.9 4.7-5 8-9.7 8z"/></svg>
+        </button>
+        <button class="btn btn-primary btn-sm btn-pill" onclick="document.getElementById('consultation-modal').classList.add('open')">
+          Book Consultation
+        </button>
+        <button class="menu-btn" aria-label="Toggle menu">
+          <span class="menu-btn-burger"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Title Banner -->
+  <section style="padding: 10rem 0 5rem 0; background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);">
+    <div class="container" style="text-align: center;">
+      <span style="font-family: var(--font-subheading); color: var(--accent-sage); font-weight: 600; text-transform: uppercase; letter-spacing: 0.15em;">What We Offer</span>
+      <h1 style="margin-top: 0.5rem;">Bespoke Design Verticals</h1>
+    </div>
+  </section>
+
+  <!-- Services Listings -->
+  <section style="padding: 6rem 0; background-color: var(--bg-primary);">
+    <div class="container">
+      <!-- Search & Filters -->
+      <div class="search-filter-container">
+        <!-- Category tags -->
+        <div class="portfolio-filters" style="margin-bottom: 0;">
+          <button class="filter-btn active" data-filter="all">All Services</button>
+          <button class="filter-btn" data-filter="residential">Residential</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+          <button class="filter-btn" data-filter="consultation">Consultation & Tech</button>
+        </div>
+
+        <!-- Search bar -->
+        <div class="search-wrapper">
+          <svg class="search-icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" class="search-input" id="service-search-bar" placeholder="Search services (e.g. modular, smart home)...">
+        </div>
+      </div>
+
+      <!-- Grid of 14 Services -->
+      <div class="cards-grid" id="services-grid-list">
+        
+        <!-- 1. Residential Interior Design -->
+        <div class="service-card" data-category="residential" id="residential">
+          <div>
+            <div class="service-icon">🏠</div>
+            <h3>Residential Interior Design</h3>
+            <p>End-to-end luxury layout, theme orchestration, and execution for apartments, villas, and modern condos.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 2. Commercial Interior Design -->
+        <div class="service-card" data-category="commercial" id="commercial">
+          <div>
+            <div class="service-icon">🏢</div>
+            <h3>Commercial Interior Design</h3>
+            <p>Premium layouts for boutique hotels, co-working layouts, and aesthetic reception lobbies.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 3. Modular Kitchen Design -->
+        <div class="service-card" data-category="residential" id="modular-kitchen">
+          <div>
+            <div class="service-icon">🍳</div>
+            <h3>Modular Kitchen Design</h3>
+            <p>Sleek, built-in kitchen modules, ergonomic layouts, premium quartz stones, and soft-close cabinets.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 4. Bedroom Design -->
+        <div class="service-card" data-category="residential" id="bedroom">
+          <div>
+            <div class="service-icon">🛏️</div>
+            <h3>Bedroom Design</h3>
+            <p>Creating relaxing bedroom sanctuaries with warm lighting, boutique closet storage, and linen finishes.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 5. Living Room Design -->
+        <div class="service-card" data-category="residential" id="living-room">
+          <div>
+            <div class="service-icon">🛋️</div>
+            <h3>Living Room Design</h3>
+            <p>Bespoke lounge sections, textured micro-cement walls, gold brass highlights, and floating television consoles.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 6. Office Interior Design -->
+        <div class="service-card" data-category="commercial" id="office-design">
+          <div>
+            <div class="service-icon">💻</div>
+            <h3>Office Interior Design</h3>
+            <p>Dynamic acoustic panels, custom ergonomic workspaces, foliage dividers, and Zoom-ready camera backgrounds.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 7. Retail Store Design -->
+        <div class="service-card" data-category="commercial" id="retail-design">
+          <div>
+            <div class="service-icon">🛍️</div>
+            <h3>Retail Store Design</h3>
+            <p>High-conversion visual merchandising layouts, premium boutique fittings, and strategic checkout lighting.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 8. Space Planning -->
+        <div class="service-card" data-category="consultation" id="space-planning">
+          <div>
+            <div class="service-icon">📏</div>
+            <h3>Space Planning</h3>
+            <p>Detailed architectural floor plans, zoning drafts, and structural flow charts maximizing usability.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 9. Furniture Design -->
+        <div class="service-card" data-category="residential" id="furniture-design">
+          <div>
+            <div class="service-icon">🪑</div>
+            <h3>Furniture Design</h3>
+            <p>Bespoke console drafts, marble coffee tables, and organic curved sofas crafted by local wood artisans.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 10. Renovation Services -->
+        <div class="service-card" data-category="residential" id="renovation">
+          <div>
+            <div class="service-icon">🛠️</div>
+            <h3>Renovation Services</h3>
+            <p>Transforming old layouts. Full floor reconstructions, plumbing revisions, and plaster restorations.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 11. Turnkey Interior Solutions -->
+        <div class="service-card" data-category="consultation" id="turnkey">
+          <div>
+            <div class="service-icon">🔑</div>
+            <h3>Turnkey Interior Solutions</h3>
+            <p>Leave everything to us. Sourcing, structural construction, paintwork, and styling. Just turn the key.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 12. 3D Visualization & Rendering -->
+        <div class="service-card" data-category="consultation" id="3d-rendering">
+          <div>
+            <div class="service-icon">🖥️</div>
+            <h3>3D Visualization & Rendering</h3>
+            <p>High-fidelity, photorealistic digital 3D model renders showing exact light bounces and materials.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 13. Landscape Design -->
+        <div class="service-card" data-category="residential" id="landscape">
+          <div>
+            <div class="service-icon">🌿</div>
+            <h3>Landscape Design</h3>
+            <p>Aesthetic garden layouts, dry stone decks, firepit seating grids, and organic flora selections.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+        <!-- 14. Smart Home Interior Solutions -->
+        <div class="service-card" data-category="consultation" id="smart-home">
+          <div>
+            <div class="service-icon">🤖</div>
+            <h3>Smart Home Interior Solutions</h3>
+            <p>Integrated voice sensors, custom motor curtain slots, hidden wiring paths, and smart light panels.</p>
+          </div>
+          <button class="btn btn-secondary btn-sm" onclick="document.getElementById('consultation-modal').classList.add('open')">Book Service</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-logo-desc">
+        <a href="index.html" class="logo">
+          BHUMI DESIGNS<span class="logo-dot"></span>
+        </a>
+        <p class="footer-desc">
+          Fusing luxury minimalism with warm, organic earthy styles to design bespoke homes and workspaces. Pinterest-inspired.
+        </p>
+      </div>
+      <div class="footer-links-col">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services Overview</a></li>
+          <li><a href="portfolio.html">Bespoke Portfolio</a></li>
+          <li><a href="packages.html">Design Packages</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="interactive.html">Cost Calculator</a></li>
+          <li><a href="interactive.html#visualizer">Color Visualizer</a></li>
+          <li><a href="blog.html">Design Blog</a></li>
+          <li><a href="support.html">FAQ Support</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay Inspired</h4>
+        <p>Subscribe to receive aesthetic design guides, space saving tips, and luxury color palettes directly.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Bhumi Designs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Consultation Modal -->
+  <div class="modal" id="consultation-modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <h3 style="margin-bottom: 0.5rem;">Book Your Free Consultation</h3>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 2rem;">Claim your 30-minute virtual session with a lead interior designer.</p>
+      <form class="validated-form">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Request Schedule</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript and Local Filter Actions -->
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('service-search-bar');
+      const serviceCards = document.querySelectorAll('.service-card');
+      const categoryButtons = document.querySelectorAll('.portfolio-filters .filter-btn');
+
+      let currentCategory = 'all';
+      let searchQuery = '';
+
+      // Search bar filter handler
+      searchInput.addEventListener('input', () => {
+        searchQuery = searchInput.value.toLowerCase().trim();
+        filterCards();
+      });
+
+      // Category filter buttons handler
+      categoryButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          categoryButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentCategory = btn.getAttribute('data-filter');
+          filterCards();
+        });
+      });
+
+      function filterCards() {
+        serviceCards.forEach(card => {
+          const title = card.querySelector('h3').textContent.toLowerCase();
+          const desc = card.querySelector('p').textContent.toLowerCase();
+          const category = card.getAttribute('data-category');
+
+          const categoryMatches = (currentCategory === 'all' || category === currentCategory);
+          const searchMatches = (title.includes(searchQuery) || desc.includes(searchQuery));
+
+          if (categoryMatches && searchMatches) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

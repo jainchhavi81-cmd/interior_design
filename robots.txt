@@ -1,0 +1,10 @@
+# www.robotstxt.org/
+
+User-agent: *
+Allow: /
+
+# Exclude sensitive dashboard portals from crawling
+Disallow: /dashboard.html
+
+# Sitemap Directive
+Sitemap: https://www.bhumidesigns.com/sitemap.xml
